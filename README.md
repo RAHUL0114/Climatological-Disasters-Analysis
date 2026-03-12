@@ -1,2 +1,3 @@
 # Climatological-Disasters-Analysis
 Visualisation project:
+This project analyzes climatological disaster data using Microsoft Excel to uncover patterns and insights related to disaster frequency, deaths, and affected populations. The analysis includes identifying the top countries impacted by disasters, performing decadal comparisons, measuring central tendency, detecting and treating outliers, and analyzing correlations between disaster occurrences and impacts. Pivot tables, charts, and an interactive dashboard are used to visualize insights and present data-driven findings.
